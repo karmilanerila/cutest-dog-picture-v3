@@ -1,0 +1,15 @@
+Build a make.fun entry for bounty u-mfnakmal-cutest-dog-picture-showdown-8c1cf79d
+(Cutest Dog Picture Showdown, $2 winner-takes-all, free, no social media).
+
+Write main.py (Python stdlib only) that procedurally draws ONE cute dog
+picture — a corgi puppy sitting in a pile of autumn leaves, one little leaf
+resting on its head, big eyes looking at the camera, warm light, simple
+background — and writes it as a deterministic 1024x1024 PNG (<=1 MiB) to
+$MAKEFUN_OUTPUT_DIR/entry.png. No downloads, no AI image generation, no
+photos. Verify locally by running main.py twice into different directories
+and comparing sha256 hashes (must be byte-identical).
+
+Create the GitHub repo karmilanerila/cutest-dog-picture-v3, commit main.py +
+README (3 live make.fun badges + ?ref=h379tqrk footer) + MIT LICENSE, push
+to main, and set the repo About homepage to the bounty page with topic
+makefun. Stop before bundle/submit; the parent re-bundles and submits.
